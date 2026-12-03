@@ -9,16 +9,16 @@
     "packages-dev": [
         {
             "name": "kongono/framework",
-            "version": "v1.20.2",
+            "version": "v1.25.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/anthonyiovanna/kongono.git",
-                "reference": "8ffc9c09ed41218c185f7f4c956be2d76b1a274b"
+                "url": "https://github.com/kongono/framework.git",
+                "reference": "d3bcc2cc32976e39cd63c42453cd476078d9aa13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/anthonyiovanna/kongono/zipball/8ffc9c09ed41218c185f7f4c956be2d76b1a274b",
-                "reference": "8ffc9c09ed41218c185f7f4c956be2d76b1a274b",
+                "url": "https://api.github.com/repos/kongono/framework/zipball/d3bcc2cc32976e39cd63c42453cd476078d9aa13",
+                "reference": "d3bcc2cc32976e39cd63c42453cd476078d9aa13",
                 "shasum": ""
             },
             "require": {
@@ -88,11 +88,11 @@
             "authors": [
                 {
                     "name": "Anthony Iovanna",
-                    "email": "anthonyiovanna@gmail.com"
+                    "email": "ant@kongono.com"
                 }
             ],
             "description": "A modern, zero-legacy PHP 8.5+ application framework built from the ground up with zero Symfony dependency and integrated Oshie (learn), Chie (build), and Hantei (debug/test) AI companions.",
-            "homepage": "https://github.com/anthonyiovanna/kongono",
+            "homepage": "https://kongono.com",
             "keywords": [
                 "ai",
                 "framework",
@@ -108,11 +108,11 @@
                 "zero-legacy"
             ],
             "support": {
-                "docs": "https://github.com/anthonyiovanna/kongono/tree/main/docs",
-                "issues": "https://github.com/anthonyiovanna/kongono/issues",
-                "source": "https://github.com/anthonyiovanna/kongono"
+                "docs": "https://kongono.com/docs",
+                "issues": "https://github.com/kongono/framework/issues",
+                "source": "https://github.com/kongono/framework"
             },
-            "time": "2026-11-25T20:11:49+00:00"
+            "time": "2026-11-28T14:51:10+00:00"
         },
         {
             "name": "myclabs/deep-copy",
